@@ -104,12 +104,8 @@ const config = {
             ],
           },
           {
-            title: 'SU & Socials',
+            title: 'Socials',
             items: [
-              {
-                label: 'Warwick SU',
-                href: 'https://www.warwicksu.com/societies-sports/societies/wtv/',
-              },
               {
                 label: 'Discord',
                 href: 'https://discord.com/invite/vyK2NsD9cz',
@@ -127,6 +123,10 @@ const config = {
           {
             title: 'More',
             items: [
+              {
+                label: 'Warwick SU',
+                href: 'https://www.warwicksu.com/societies-sports/societies/wtv/',
+              },
               {
                 label: 'GitHub',
                 href: 'https://github.com/Warwick-TV/wtv-wiki',
