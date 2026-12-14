@@ -20,10 +20,10 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://warwick-tv.github.io',
+  url: 'https://wiki.wwtv.uk',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/wtv-wiki/',
+  baseUrl: '/',
 
   trailingSlash: true,
 
